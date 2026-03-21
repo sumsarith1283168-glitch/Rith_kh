@@ -1,0 +1,144 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Burger",
+      "price": 5.99,
+      "qty": 100,
+      "image": "image/image copy 24.png"
+    },
+    {
+      "id": 2,
+      "name": "Pizza",
+      "price": 8.99,
+      "qty": 100,
+      "image": "image/image copy 25.png"
+    },
+    {
+      "id": 3,
+      "name": "Fried Chicken",
+      "price": 6.49,
+      "qty": 100,
+      "image": "image/image copy 26.png"
+    },
+    {
+      "id": 4,
+      "name": "French Fries",
+      "price": 2.99,
+      "qty": 100,
+      "image": "image/image copy 27.png"
+    },
+    {
+      "id": 5,
+      "name": "Hot Dog",
+      "price": 3.99,
+      "qty": 100,
+      "image": "image/image copy 28.png"
+    },
+    {
+      "id": 6,
+      "name": "Sandwich",
+      "price": 4.99,
+      "qty": 100,
+      "image": "https://source.unsplash.com/300x200/?sandwich"
+    },
+    {
+      "id": 7,
+      "name": "Coca Cola",
+      "price": 1.5,
+      "qty": 100,
+      "image": "https://source.unsplash.com/300x200/?coca-cola"
+    },
+    {
+      "id": 8,
+      "name": "Pepsi",
+      "price": 1.5,
+      "qty": 100,
+      "image": "https://source.unsplash.com/300x200/?pepsi"
+    },
+    {
+      "id": 9,
+      "name": "Orange Juice",
+      "price": 2.5,
+      "qty": 100,
+      "image": "https://source.unsplash.com/300x200/?orange-juice"
+    },
+    {
+      "id": 10,
+      "name": "Milk Tea",
+      "price": 3.25,
+      "qty": 100,
+      "image": "https://source.unsplash.com/300x200/?milk-tea"
+    },
+    {
+      "id": 11,
+      "name": "Ice Coffee",
+      "price": 2.75,
+      "qty": 100,
+      "image": "https://source.unsplash.com/300x200/?iced-coffee"
+    },
+    {
+      "id": 12,
+      "name": "Chocolate Cake",
+      "price": 4.5,
+      "qty": 100,
+      "image": "https://source.unsplash.com/300x200/?chocolate-cake"
+    },
+    {
+      "id": 13,
+      "name": "Donut",
+      "price": 1.99,
+      "qty": 100,
+      "image": "https://source.unsplash.com/300x200/?donut"
+    },
+    {
+      "id": 14,
+      "name": "Ice Cream",
+      "price": 2.99,
+      "qty": 100,
+      "image": "https://source.unsplash.com/300x200/?ice-cream"
+    },
+    {
+      "id": 15,
+      "name": "Chicken Nugget",
+      "price": 3.49,
+      "qty": 100,
+      "image": "https://source.unsplash.com/300x200/?chicken-nuggets"
+    },
+    {
+      "id": 16,
+      "name": "Spring Roll",
+      "price": 3.25,
+      "qty": 100,
+      "image": "https://source.unsplash.com/300x200/?spring-roll"
+    },
+    {
+      "id": 17,
+      "name": "Beef Steak",
+      "price": 12.99,
+      "qty": 100,
+      "image": "https://source.unsplash.com/300x200/?steak"
+    },
+    {
+      "id": 18,
+      "name": "Grilled Chicken",
+      "price": 9.99,
+      "qty": 100,
+      "image": "https://source.unsplash.com/300x200/?grilled-chicken"
+    },
+    {
+      "id": 19,
+      "name": "Salad",
+      "price": 4.25,
+      "qty": 100,
+      "image": "https://source.unsplash.com/300x200/?salad"
+    },
+    {
+      "id": 20,
+      "name": "Spaghetti",
+      "price": 7.49,
+      "qty": 100,
+      "image": "https://source.unsplash.com/300x200/?spaghetti"
+    }
+  ]
+}

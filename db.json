@@ -1,0 +1,286 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Sok Dara",
+            "email": "dara@gmail.com",
+            "age": 20
+        },
+        {
+            "id": 2,
+            "name": "Chan Srey",
+            "email": "srey@gmail.com",
+            "age": 22
+        },
+        {
+            "id": 3,
+            "name": "Vannak Kim",
+            "email": "vannak@gmail.com",
+            "age": 19
+        },
+        {
+            "id": 4,
+            "name": "Rithy Meng",
+            "email": "rithy@gmail.com",
+            "age": 23
+        },
+        {
+            "id": 5,
+            "name": "Dalin Pich",
+            "email": "dalin@gmail.com",
+            "age": 21
+        },
+        {
+            "id": 6,
+            "name": "Sokha Chum",
+            "email": "sokha@gmail.com",
+            "age": 24
+        },
+        {
+            "id": 7,
+            "name": "Nita Ly",
+            "email": "nita@gmail.com",
+            "age": 20
+        },
+        {
+            "id": 8,
+            "name": "Piseth Heng",
+            "email": "piseth@gmail.com",
+            "age": 25
+        },
+        {
+            "id": 9,
+            "name": "Sreymom Chea",
+            "email": "sreymom@gmail.com",
+            "age": 22
+        },
+        {
+            "id": 10,
+            "name": "Davy Sok",
+            "email": "davy@gmail.com",
+            "age": 19
+        },
+        {
+            "id": 11,
+            "name": "Kimlong Chan",
+            "email": "kimlong@gmail.com",
+            "age": 23
+        },
+        {
+            "id": 12,
+            "name": "Bopha Meas",
+            "email": "bopha@gmail.com",
+            "age": 21
+        },
+        {
+            "id": 13,
+            "name": "Vichea Heng",
+            "email": "vichea@gmail.com",
+            "age": 24
+        },
+        {
+            "id": 14,
+            "name": "Rina Sok",
+            "email": "rina@gmail.com",
+            "age": 20
+        },
+        {
+            "id": 15,
+            "name": "Sothy Lim",
+            "email": "sothy@gmail.com",
+            "age": 22
+        },
+        {
+            "id": 16,
+            "name": "Mony Roth",
+            "email": "mony@gmail.com",
+            "age": 23
+        },
+        {
+            "id": 17,
+            "name": "Kanha Ly",
+            "email": "kanha@gmail.com",
+            "age": 21
+        },
+        {
+            "id": 18,
+            "name": "Pisey Chum",
+            "email": "pisey@gmail.com",
+            "age": 24
+        },
+        {
+            "id": 19,
+            "name": "Saran Kim",
+            "email": "saran@gmail.com",
+            "age": 20
+        },
+        {
+            "id": 20,
+            "name": "Sreynich Pov",
+            "email": "sreynich@gmail.com",
+            "age": 22
+        }
+    ],
+    "products": [
+        {
+            "id": 1,
+            "name": "Burger",
+            "price": 5.99,
+            "qty": 100,
+            "category": "Food",
+            "stock": 50
+        },
+        {
+            "id": 2,
+            "name": "Pizza",
+            "price": 8.99,
+            "qty": 100,
+            "category": "Food",
+            "stock": 40
+        },
+        {
+            "id": 3,
+            "name": "Fried Chicken",
+            "price": 6.49,
+            "qty": 100,
+            "category": "Food",
+            "stock": 35
+        },
+        {
+            "id": 4,
+            "name": "French Fries",
+            "price": 2.99,
+            "qty": 100,
+            "category": "Snack",
+            "stock": 60
+        },
+        {
+            "id": 5,
+            "name": "Hot Dog",
+            "price": 3.99,
+            "qty": 100,
+            "category": "Food",
+            "stock": 45
+        },
+        {
+            "id": 6,
+            "name": "Sandwich",
+            "price": 4.99,
+            "qty": 100,
+            "category": "Food",
+            "stock": 30
+        },
+        {
+            "id": 7,
+            "name": "Coca Cola",
+            "price": 1.50,
+            "qty": 100,
+            "category": "Drink",
+            "stock": 100
+        },
+        {
+            "id": 8,
+            "name": "Pepsi",
+            "price": 1.50,
+            "qty": 100,
+            "category": "Drink",
+            "stock": 90
+        },
+        {
+            "id": 9,
+            "name": "Orange Juice",
+            "price": 2.50,
+            "qty": 100,
+            "category": "Drink",
+            "stock": 70
+        },
+        {
+            "id": 10,
+            "name": "Milk Tea",
+            "price": 3.25,
+            "qty": 100,
+            "category": "Drink",
+            "stock": 65
+        },
+        {
+            "id": 11,
+            "name": "Ice Coffee",
+            "price": 2.75,
+            "qty": 100,
+            "category": "Drink",
+            "stock": 80
+        },
+        {
+            "id": 12,
+            "name": "Chocolate Cake",
+            "price": 4.50,
+            "qty": 100,
+            "category": "Dessert",
+            "stock": 25
+        },
+        {
+            "id": 13,
+            "name": "Donut",
+            "price": 1.99,
+            "qty": 100,
+            "category": "Dessert",
+            "stock": 55
+        },
+        {
+            "id": 14,
+            "name": "Ice Cream",
+            "price": 2.99,
+            "qty": 100,
+            "category": "Dessert",
+            "stock": 40
+        },
+        {
+            "id": 15,
+            "name": "Chicken Nugget",
+            "price": 3.49,
+            "qty": 100,
+            "category": "Snack",
+            "stock": 50
+        },
+        {
+            "id": 16,
+            "name": "Spring Roll",
+            "price": 3.25,
+            "qty": 100,
+            "category": "Snack",
+            "stock": 35
+        },
+        {
+            "id": 17,
+            "name": "Beef Steak",
+            "price": 12.99,
+            "qty": 100,
+            "category": "Food",
+            "stock": 20
+        },
+        {
+            "id": 18,
+            "name": "Grilled Chicken",
+            "price": 9.99,
+            "qty": 100,
+            "category": "Food",
+            "stock": 28
+        },
+        {
+            "id": 19,
+            "name": "Salad",
+            "price": 4.25,
+            "qty": 100,
+            "category": "Food",
+            "stock": 32
+        },
+        {
+            "id": 20,
+            "name": "Spaghetti",
+            "price": 7.49,
+            "qty": 100,
+            "category": "Food",
+            "stock": 26
+        }
+    ]
+}
