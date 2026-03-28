@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Cards Grid</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f0f2f5;
+      padding: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card-content h4 {
+      margin: 0 0 10px;
+    }
+
+    .card-content p {
+      font-size: 14px;
+      color: #555;
+      margin: 5px 0;
+    }
+
+    .ai-text {
+      font-style: italic;
+      color: #007bff;
+    }
+
+    .extra-text {
+      font-size: 13px;
+      color: #888;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>AI Generated Cards</h2>
+<div class="grid" id="cardContainer"></div>
+
+<script>
+// Sample product data (10 items)
+const products = [
+  {name: "Laptop", price: 800, qty: 5},
+  {name: "Phone", price: 500, qty: 10},
+  {name: "Tablet", price: 300, qty: 7},
+  {name: "Camera", price: 600, qty: 3},
+  {name: "Headphone", price: 150, qty: 15},
+  {name: "Smartwatch", price: 200, qty: 8},
+  {name: "Speaker", price: 120, qty: 12},
+  {name: "Monitor", price: 350, qty: 4},
+  {name: "Keyboard", price: 80, qty: 20},
+  {name: "Mouse", price: 40, qty: 25}
+];
+
+// ---------------------------
+// Mock AI fetch function
+// Replace this with your backend API call to OpenAI
+async function getAIText(prompt) {
+  return new Promise((resolve) => {
+    setTimeout(() => {
+      resolve(`AI says: "${prompt}"`);
+    }, 300 + Math.random() * 500); // random delay to simulate network
+  });
+}
+// ---------------------------
+
+async function createCards() {
+  const container = document.getElementById("cardContainer");
+
+  // Create card elements with placeholders
+  products.forEach((product, i) => {
+    const card = document.createElement("div");
+    card.className = "card";
+    const imageUrl = `https://picsum.photos/300/200?random=${i}`;
+
+    card.innerHTML = `
+      <img src="${imageUrl}" />
+      <div class="card-content">
+        <h4>${product.name}</h4>
+        <p>Price: $${product.price}</p>
+        <p>Qty: ${product.qty}</p>
+        <p class="ai-text">Loading AI caption...</p>
+        <p class="extra-text">Loading extra info...</p>
+      </div>
+    `;
+    container.appendChild(card);
+  });
+
+  // Fetch all AI captions in parallel
+  const captions = await Promise.all(
+    products.map(p => getAIText(`Write a catchy caption about ${p.name}`))
+  );
+
+  const extras = await Promise.all(
+    products.map(p => getAIText(`Write a 1-2 sentence description about ${p.name}`))
+  );
+
+  // Update card content
+  const cards = document.querySelectorAll(".card");
+  cards.forEach((card, i) => {
+    card.querySelector(".ai-text").innerText = captions[i];
+    card.querySelector(".extra-text").innerText = extras[i];
+  });
+}
+
+// Run
+createCards();
+</script>
+
+</body>
+</html>
